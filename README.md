@@ -40,12 +40,14 @@ Most apps don't set this flag, and even when they do, some components still enfo
 
 This module hooks `System UI` directly to remove that dialog, simulating the intended behavior system-wide no matter what the app does.
 
-## Visual Comparison
+## Demo
 
-| Default Behavior | Module Enabled |
-|:---:|:---:|
-| <img src="media/module_disabled.gif" width="220" alt="Face unlock requiring manual confirmation" /> | <img src="media/module_enabled.gif" width="220" alt="Face unlock with confirmation bypassed" /> |
-| Face unlock with manual confirmation required | Face unlock with automatic confirmation bypass |
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/demo_dark.gif">
+    <img src=".github/assets/demo_light.gif" width="800" alt="The same PayPal sign-in twice: stock waits for a tap on Confirm after face unlock, Biometric Bypass continues without it">
+  </picture>
+</p>
 
 ## Compatibility
 
